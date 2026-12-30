@@ -80,7 +80,7 @@ tracked on the [roadmap board](https://github.com/orgs/esploro-group/projects/1)
   [#10](https://github.com/esploro-group/regulus/issues/10)), and ADK Python is supported through
   `regulus-server`. Still open: a scaffold quickstart that works from published artefacts
   ([#6](https://github.com/esploro-group/regulus/issues/6)), signed cross-org A2A calls
-  ([#22](https://github.com/esploro-group/regulus/issues/22)), and TypeScript adapter
+  ([#22](https://github.com/esploro-group/regulus/issues/22)), and the TypeScript adapter
   ([#93](https://github.com/esploro-group/regulus/issues/93)).
 - **[0.4: an audit trail and evidence you can rely on](https://github.com/esploro-group/regulus/milestone/2).**
   A durable, append-only audit chain ([#31](https://github.com/esploro-group/regulus/issues/31)) with per-event signatures
